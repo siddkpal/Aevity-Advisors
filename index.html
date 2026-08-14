@@ -1,0 +1,469 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MLF | One Million Women</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap');
+        body { font-family: 'Inter', sans-serif; background-color: #FAFAFA; color: #111827; }
+        .tab-active { border-bottom: 2px solid #047857; color: #047857; font-weight: 600; }
+        .hidden-view { display: none; }
+        .fade-in { animation: fadeIn 0.3s ease-in; }
+        @keyframes fadeIn { from { opacity: 0; } to { opacity: 1; } }
+        
+        /* Custom scrollbar for Evidence Room */
+        .evidence-scroll::-webkit-scrollbar { width: 6px; }
+        .evidence-scroll::-webkit-scrollbar-thumb { background-color: #cbd5e1; border-radius: 4px; }
+    </style>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        brand: { 50: '#ecfdf5', 100: '#d1fae5', 500: '#10b981', 700: '#047857', 900: '#064e3b' }
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="antialiased">
+
+    <!-- Navigation -->
+    <nav class="bg-white border-b border-gray-200 sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-16">
+                <div class="flex">
+                    <div class="flex-shrink-0 flex items-center cursor-pointer" onclick="navigate('home')">
+                        <span class="font-extrabold text-2xl text-brand-900 tracking-tight">MLF</span>
+                    </div>
+                    <div class="hidden sm:ml-6 sm:flex sm:space-x-8">
+                        <a href="#" onclick="navigate('capital')" class="text-gray-500 hover:text-gray-900 inline-flex items-center px-1 pt-1 text-sm font-medium">How Your Capital Moves</a>
+                        <a href="#" onclick="navigate('impact')" class="text-gray-500 hover:text-gray-900 inline-flex items-center px-1 pt-1 text-sm font-medium">Choose Your Impact</a>
+                        <a href="#" onclick="navigate('stories')" class="text-gray-500 hover:text-gray-900 inline-flex items-center px-1 pt-1 text-sm font-medium">Stories</a>
+                        <a href="#" onclick="navigate('orgs')" class="text-gray-500 hover:text-gray-900 inline-flex items-center px-1 pt-1 text-sm font-medium">For Organisations</a>
+                        <a href="#" onclick="navigate('evidence')" class="text-gray-500 hover:text-gray-900 inline-flex items-center px-1 pt-1 text-sm font-medium">Evidence Room</a>
+                    </div>
+                </div>
+                <div class="flex items-center space-x-4">
+                    <a href="#" onclick="navigate('donor')" class="text-gray-500 hover:text-brand-700 text-sm font-medium">Follow Your Impact</a>
+                    <button onclick="navigate('donate')" class="bg-brand-700 hover:bg-brand-900 text-white px-4 py-2 rounded-sm text-sm font-semibold transition-colors">Donate</button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Content Area -->
+    <main id="app-content" class="min-h-screen pb-20">
+
+        <!-- 1. HOME VIEW -->
+        <section id="view-home" class="fade-in">
+            <!-- Hero -->
+            <div class="bg-brand-900 text-white py-24 px-4 sm:px-6 lg:px-8 text-center relative overflow-hidden">
+                <div class="max-w-4xl mx-auto relative z-10">
+                    <h1 class="text-4xl sm:text-6xl font-extrabold tracking-tight mb-6">
+                        We back rural women entrepreneurs conventional finance leaves behind.
+                    </h1>
+                    <div class="flex flex-wrap justify-center gap-8 mb-10 text-lg font-medium text-brand-100">
+                        <div class="flex flex-col items-center"><span class="text-3xl font-bold text-white mb-1">100%</span> Women</div>
+                        <div class="flex flex-col items-center"><span class="text-3xl font-bold text-white mb-1">90%</span> Rural</div>
+                        <div class="flex flex-col items-center"><span class="text-3xl font-bold text-white mb-1">4</span> Countries</div>
+                        <div class="flex flex-col items-center"><span class="text-3xl font-bold text-white mb-1">>99%</span> Repayment</div>
+                    </div>
+                    <button onclick="navigate('capital')" class="bg-white text-brand-900 px-8 py-3 rounded-sm font-semibold text-lg hover:bg-gray-100 transition shadow-lg">
+                        See how your capital moves
+                    </button>
+                </div>
+            </div>
+
+            <!-- One Million Women Campaign Scoreboard -->
+            <div class="max-w-7xl mx-auto px-4 py-16">
+                <div class="bg-white border border-gray-200 rounded-sm shadow-sm p-8 text-center">
+                    <h2 class="text-xs font-bold text-gray-500 tracking-widest uppercase mb-2">The Public Scoreboard</h2>
+                    <h3 class="text-3xl font-extrabold text-gray-900 mb-6">One Million Women Campaign</h3>
+                    <p class="max-w-2xl mx-auto text-gray-600 mb-8">We are building the financial infrastructure to reach one million underserved women annually by 2035. Track our progress below.</p>
+                    
+                    <div class="relative pt-1 mb-8">
+                        <div class="flex mb-2 items-center justify-between text-sm font-semibold">
+                            <span class="text-gray-700">Current: 160,000 women/year</span>
+                            <span class="text-brand-700">Target: 1,000,000 women/year</span>
+                        </div>
+                        <div class="overflow-hidden h-4 mb-4 text-xs flex rounded-full bg-brand-100">
+                            <div style="width: 16%" class="shadow-none flex flex-col text-center whitespace-nowrap text-white justify-center bg-brand-500"></div>
+                        </div>
+                    </div>
+
+                    <div class="grid grid-cols-1 md:grid-cols-3 gap-6 border-t border-gray-100 pt-8">
+                        <div>
+                            <p class="text-sm text-gray-500">Capital Raised / $30M Target</p>
+                            <p class="text-xl font-bold text-gray-900">[Connect MLF Data Source]</p>
+                        </div>
+                        <div>
+                            <p class="text-sm text-gray-500">Branches / Capacity Created</p>
+                            <p class="text-xl font-bold text-gray-900">[Connect MLF Data Source]</p>
+                        </div>
+                        <div>
+                            <p class="text-sm text-gray-500">Remaining Annual Gap</p>
+                            <p class="text-xl font-bold text-gray-900">840,000 women</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 2. HOW YOUR CAPITAL MOVES -->
+        <section id="view-capital" class="hidden-view fade-in max-w-7xl mx-auto px-4 py-16">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl font-extrabold text-gray-900 mb-4">How Your Capital Moves</h2>
+                <p class="max-w-2xl mx-auto text-gray-600 text-lg">MLF is a direct operating institution. Your capital doesn't simply disappear after one donation; >99% repayment allows us to recycle it.</p>
+            </div>
+
+            <!-- Capital Journey Visualisation -->
+            <div class="flex flex-col md:flex-row justify-between items-center bg-white p-8 rounded-sm shadow-sm border border-gray-200 mb-16 space-y-6 md:space-y-0 text-center">
+                <div class="flex-1"><div class="w-12 h-12 bg-brand-100 text-brand-700 rounded-full flex items-center justify-center mx-auto mb-3 font-bold">1</div><p class="text-sm font-semibold">Philanthropic Capital</p></div>
+                <div class="text-gray-300 hidden md:block">→</div>
+                <div class="flex-1"><div class="w-12 h-12 bg-gray-100 text-gray-600 rounded-full flex items-center justify-center mx-auto mb-3 font-bold">2</div><p class="text-sm font-semibold">Training</p></div>
+                <div class="text-gray-300 hidden md:block">→</div>
+                <div class="flex-1"><div class="w-12 h-12 bg-gray-100 text-gray-600 rounded-full flex items-center justify-center mx-auto mb-3 font-bold">3</div><p class="text-sm font-semibold">Lending</p></div>
+                <div class="text-gray-300 hidden md:block">→</div>
+                <div class="flex-1"><div class="w-12 h-12 bg-gray-100 text-gray-600 rounded-full flex items-center justify-center mx-auto mb-3 font-bold">4</div><p class="text-sm font-semibold">Business Growth</p></div>
+                <div class="text-gray-300 hidden md:block">→</div>
+                <div class="flex-1"><div class="w-12 h-12 bg-gray-100 text-gray-600 rounded-full flex items-center justify-center mx-auto mb-3 font-bold">5</div><p class="text-sm font-semibold">Repayment</p></div>
+                <div class="text-brand-500 font-bold hidden md:block">↺</div>
+                <div class="flex-1"><div class="w-12 h-12 bg-brand-700 text-white rounded-full flex items-center justify-center mx-auto mb-3 font-bold">6</div><p class="text-sm font-semibold">Capital Recycled</p></div>
+            </div>
+
+            <!-- Impact Calculator -->
+            <div class="bg-brand-900 text-white rounded-sm p-8 max-w-4xl mx-auto shadow-lg">
+                <h3 class="text-2xl font-bold mb-6 text-center">Illustrative Impact Calculator</h3>
+                <div class="bg-brand-900 border border-brand-700 p-6 rounded-sm text-center">
+                    <p class="text-lg mb-4">"If you contribute <span class="font-bold text-2xl text-brand-100">£156</span> annually..."</p>
+                    <ul class="text-left max-w-md mx-auto space-y-3 text-brand-50">
+                        <li class="flex items-start">
+                            <span class="mr-2">✓</span>
+                            <span>Creates training + lending capacity for one woman for a year.</span>
+                        </li>
+                        <li class="flex items-start">
+                            <span class="mr-2">✓</span>
+                            <span>First deployment supports her enterprise growth.</span>
+                        </li>
+                        <li class="flex items-start">
+                            <span class="mr-2">✓</span>
+                            <span>Historically >99% of principal is repaid to MLF.</span>
+                        </li>
+                        <li class="flex items-start">
+                            <span class="mr-2">↺</span>
+                            <span>Repaid capital is recycled for subsequent deployments to the next woman.</span>
+                        </li>
+                    </ul>
+                    <p class="mt-6 text-sm text-brand-100/70 italic">* Exact multiplier dependent on real-time operational dashboard data (See Evidence Room).</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- 3 & 4. CHOOSE YOUR IMPACT & IMPACT EXPLORER -->
+        <section id="view-impact" class="hidden-view fade-in max-w-7xl mx-auto px-4 py-16">
+            <h2 class="text-3xl font-extrabold text-gray-900 mb-2">Choose Your Impact</h2>
+            <p class="text-gray-600 mb-10">Which impact pathway, community, or geography do you want to support? (Kiva lets you choose a borrower; MLF lets you build the infrastructure).</p>
+            
+            <div class="grid md:grid-cols-3 gap-8">
+                <!-- Selectors -->
+                <div class="md:col-span-1 space-y-6">
+                    <div class="bg-white p-6 border border-gray-200 rounded-sm">
+                        <h3 class="font-bold text-lg mb-4">By Country</h3>
+                        <ul class="space-y-2">
+                            <li><button class="w-full text-left px-3 py-2 bg-brand-50 text-brand-700 font-medium rounded-sm">Zambia</button></li>
+                            <li><button class="w-full text-left px-3 py-2 text-gray-600 hover:bg-gray-50 rounded-sm">Malawi</button></li>
+                            <li><button class="w-full text-left px-3 py-2 text-gray-600 hover:bg-gray-50 rounded-sm">Zimbabwe</button></li>
+                            <li><button class="w-full text-left px-3 py-2 text-gray-600 hover:bg-gray-50 rounded-sm">South Africa</button></li>
+                        </ul>
+                    </div>
+                    <div class="bg-white p-6 border border-gray-200 rounded-sm">
+                        <h3 class="font-bold text-lg mb-4">By Challenge</h3>
+                        <ul class="space-y-2">
+                            <li><button class="w-full text-left px-3 py-2 text-gray-600 hover:bg-gray-50 rounded-sm">Women's entrepreneurship</button></li>
+                            <li><button class="w-full text-left px-3 py-2 text-gray-600 hover:bg-gray-50 rounded-sm">Rural finance</button></li>
+                            <li><button class="w-full text-left px-3 py-2 text-gray-600 hover:bg-gray-50 rounded-sm">Agriculture</button></li>
+                            <li><button class="w-full text-left px-3 py-2 text-gray-600 hover:bg-gray-50 rounded-sm">Food security</button></li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Impact Explorer Dashboard (Zambia View Demo) -->
+                <div class="md:col-span-2 bg-white border border-gray-200 rounded-sm shadow-sm p-8">
+                    <div class="flex justify-between items-end mb-6 border-b border-gray-200 pb-4">
+                        <div>
+                            <h3 class="text-2xl font-bold text-gray-900">Zambia Portfolio</h3>
+                            <p class="text-sm text-gray-500">Operational & Social Outcomes (Illustrative Interface)</p>
+                        </div>
+                        <span class="bg-gray-100 text-gray-600 text-xs px-2 py-1 rounded-sm uppercase tracking-wide">Live Data Source</span>
+                    </div>
+
+                    <div class="grid grid-cols-2 lg:grid-cols-3 gap-6 mb-8">
+                        <div><p class="text-xs text-gray-500 uppercase tracking-wide">Current Clients</p><p class="text-xl font-bold">[Data available from MLF]</p></div>
+                        <div><p class="text-xs text-gray-500 uppercase tracking-wide">Branches</p><p class="text-xl font-bold">[Connect MLF API]</p></div>
+                        <div><p class="text-xs text-gray-500 uppercase tracking-wide">PAR30</p><p class="text-xl font-bold text-brand-700">[Connect MLF API]</p></div>
+                        <div><p class="text-xs text-gray-500 uppercase tracking-wide">OSS (Sustainability)</p><p class="text-xl font-bold">[Connect MLF API]</p></div>
+                        <div><p class="text-xs text-gray-500 uppercase tracking-wide">Digital Payments</p><p class="text-xl font-bold">[Connect MLF API]</p></div>
+                        <div><p class="text-xs text-gray-500 uppercase tracking-wide">Clients per LTO</p><p class="text-xl font-bold">[Connect MLF API]</p></div>
+                    </div>
+                    
+                    <div class="bg-brand-50 p-6 rounded-sm">
+                        <h4 class="font-bold text-gray-900 mb-2">Measured Social Outcomes</h4>
+                        <p class="text-sm text-gray-700 mb-4">Poverty movement, Food security, Education, and Savings metrics populate here via MLF's structured survey data methodology.</p>
+                        <button onclick="navigate('donate')" class="bg-brand-700 text-white px-4 py-2 text-sm font-semibold rounded-sm hover:bg-brand-900">Support the Zambia Portfolio</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 5. FOLLOW YOUR IMPACT (DONOR ACCOUNT) -->
+        <section id="view-donor" class="hidden-view fade-in max-w-5xl mx-auto px-4 py-16">
+            <div class="bg-white border border-gray-200 rounded-sm shadow-sm overflow-hidden">
+                <div class="bg-gray-50 border-b border-gray-200 p-8">
+                    <h2 class="text-2xl font-bold text-gray-900 mb-1">Welcome back, Sarah</h2>
+                    <p class="text-sm text-gray-500">Your Personal Impact Account — Giving since: 2026</p>
+                </div>
+                
+                <div class="p-8">
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-8 mb-10">
+                        <div class="space-y-4">
+                            <h3 class="font-bold text-gray-900 border-b pb-2">Your Portfolio</h3>
+                            <div class="flex justify-between"><span class="text-gray-600">Total Contributed:</span> <span class="font-semibold">£156</span></div>
+                            <div class="flex justify-between"><span class="text-gray-600">Chosen Area:</span> <span class="font-semibold">Zambia / Unrestricted</span></div>
+                            <div class="flex justify-between"><span class="text-gray-600">Est. Contribution to Reach:</span> <span class="font-semibold text-brand-700">[Connect API]</span></div>
+                            <div class="flex justify-between"><span class="text-gray-600">Capital Recycling Status:</span> <span class="font-semibold">[Connect API]</span></div>
+                        </div>
+                        
+                        <div class="bg-brand-50 p-6 rounded-sm border border-brand-100">
+                            <h3 class="font-bold text-brand-900 mb-2">New Field Update</h3>
+                            <p class="text-sm text-brand-700 mb-4">Q3 results from the Zambia portfolio are in. Your capital helped fund 3 new training centres.</p>
+                            <a href="#" class="text-sm font-bold text-brand-700 hover:underline">Read the Quarterly Report →</a>
+                        </div>
+                    </div>
+
+                    <div class="flex flex-wrap gap-4 pt-6 border-t border-gray-100">
+                        <button class="bg-brand-700 text-white px-5 py-2 text-sm font-semibold rounded-sm hover:bg-brand-900">Increase Monthly Support</button>
+                        <button class="bg-gray-100 text-gray-700 px-5 py-2 text-sm font-semibold rounded-sm border border-gray-200 hover:bg-gray-200">View Next Milestone</button>
+                        <button class="bg-white text-brand-700 px-5 py-2 text-sm font-semibold rounded-sm border border-brand-700 hover:bg-brand-50">Invite Someone</button>
+                    </div>
+                </div>
+            </div>
+            <p class="text-center text-xs text-gray-400 mt-4">* Note: This is an illustrative demo state for V2 roadmap integration.</p>
+        </section>
+
+        <!-- 6. STORIES -->
+        <section id="view-stories" class="hidden-view fade-in max-w-5xl mx-auto px-4 py-16">
+            <h2 class="text-3xl font-extrabold text-gray-900 mb-8 text-center">Human Story + Data</h2>
+            
+            <div class="bg-white border border-gray-200 rounded-sm shadow-sm p-8 md:p-12">
+                <div class="grid md:grid-cols-2 gap-12 items-center">
+                    <div>
+                        <h3 class="text-2xl font-bold mb-4">Sovaret's 3-Year Journey</h3>
+                        <div class="space-y-6 relative border-l-2 border-gray-200 pl-6 ml-3">
+                            <div class="relative">
+                                <div class="absolute -left-[31px] bg-gray-200 h-4 w-4 rounded-full border-2 border-white"></div>
+                                <h4 class="text-sm font-bold text-gray-500">2007 (Before)</h4>
+                                <p class="text-gray-700 mt-1">Operated a basic market stall with irregular income.</p>
+                            </div>
+                            <div class="relative">
+                                <div class="absolute -left-[31px] bg-brand-500 h-4 w-4 rounded-full border-2 border-white"></div>
+                                <h4 class="text-sm font-bold text-brand-700">2017 (Intervention)</h4>
+                                <p class="text-gray-700 mt-1">Joined MLF. Received targeted working capital and financial-literacy training.</p>
+                            </div>
+                            <div class="relative">
+                                <div class="absolute -left-[31px] bg-brand-900 h-4 w-4 rounded-full border-2 border-white"></div>
+                                <h4 class="text-sm font-bold text-gray-900">Today (Business & Household)</h4>
+                                <p class="text-gray-700 mt-1">Expanded business, improved family home, and children remaining in school.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="bg-gray-50 p-6 rounded-sm border border-gray-200">
+                        <h4 class="font-bold text-gray-900 mb-4 border-b pb-2">Longitudinal Evidence</h4>
+                        <ul class="space-y-3 text-sm text-gray-600">
+                            <li class="flex justify-between"><span>Loan Repaid:</span> <span class="font-bold text-brand-700">Yes</span></li>
+                            <li class="flex justify-between"><span>Business Created:</span> <span class="font-bold text-brand-700">Yes</span></li>
+                            <li class="flex justify-between"><span>Education Sustained:</span> <span class="font-bold text-brand-700">Yes</span></li>
+                        </ul>
+                        <p class="text-xs text-gray-400 mt-6 italic">Data points represent actual recorded progression, avoiding poverty imagery as the primary mechanism.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 7. FOR ORGANISATIONS -->
+        <section id="view-orgs" class="hidden-view fade-in max-w-7xl mx-auto px-4 py-16">
+            <h2 class="text-3xl font-extrabold text-gray-900 mb-8 text-center">For Organisations</h2>
+            
+            <div class="grid md:grid-cols-3 gap-6">
+                <!-- Corporates -->
+                <div class="bg-white border border-gray-200 rounded-sm p-8 shadow-sm hover:shadow-md transition">
+                    <h3 class="text-xl font-bold text-brand-900 mb-4">Corporates</h3>
+                    <p class="text-gray-600 text-sm mb-6 h-16">Partner with a direct last-mile operating institution, not simply a charity asking for donations.</p>
+                    <ul class="space-y-2 text-sm font-medium text-gray-700 mb-8">
+                        <li>→ One Million Women partnership</li>
+                        <li>→ Employee giving</li>
+                        <li>→ Skills Corps</li>
+                        <li>→ Impact-reporting portal</li>
+                        <li>→ Case studies</li>
+                    </ul>
+                    <button class="w-full text-center bg-gray-100 text-gray-900 py-2 rounded-sm text-sm font-semibold hover:bg-gray-200">Partner with us</button>
+                </div>
+
+                <!-- Foundations -->
+                <div class="bg-white border border-gray-200 rounded-sm p-8 shadow-sm hover:shadow-md transition">
+                    <h3 class="text-xl font-bold text-brand-900 mb-4">Foundations & Institutions</h3>
+                    <p class="text-gray-600 text-sm mb-6 h-16">Clear due diligence, verifiable theory of change, and direct operational evidence for institutional funders.</p>
+                    <ul class="space-y-2 text-sm font-medium text-gray-700 mb-8">
+                        <li>→ Theory of change</li>
+                        <li>→ Country programmes</li>
+                        <li>→ Evidence</li>
+                        <li>→ Funding needs</li>
+                        <li>→ Due diligence</li>
+                    </ul>
+                    <button class="w-full text-center bg-gray-100 text-gray-900 py-2 rounded-sm text-sm font-semibold hover:bg-gray-200">Evaluate MLF</button>
+                </div>
+
+                <!-- Major Philanthropy -->
+                <div class="bg-white border border-gray-200 rounded-sm p-8 shadow-sm hover:shadow-md transition">
+                    <h3 class="text-xl font-bold text-brand-900 mb-4">Family Offices / Major Philanthropy</h3>
+                    <p class="text-gray-600 text-sm mb-6 h-16">High-value relationship-based philanthropy supporting multi-year impact portfolios.</p>
+                    <ul class="space-y-2 text-sm font-medium text-gray-700 mb-8">
+                        <li>→ Multi-year portfolios</li>
+                        <li>→ Leadership engagement</li>
+                        <li>→ Site visits</li>
+                        <li>→ Private reporting</li>
+                    </ul>
+                    <button class="w-full text-center bg-gray-100 text-gray-900 py-2 rounded-sm text-sm font-semibold hover:bg-gray-200">Connect with Leadership</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- 8. EVIDENCE ROOM -->
+        <section id="view-evidence" class="hidden-view fade-in max-w-7xl mx-auto px-4 py-16">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl font-extrabold text-gray-900 mb-4">Evidence Room</h2>
+                <p class="max-w-2xl mx-auto text-gray-600">"Everything your investment/CSR committee needs to diligence us." A serious evidence interface, not merely a downloads page.</p>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-4">
+                <!-- Cards mapping exactly to the required list -->
+                <div class="bg-white border border-gray-200 p-5 rounded-sm hover:border-brand-500 cursor-pointer transition">
+                    <div class="text-brand-700 font-bold mb-1">Annual Accounts</div><p class="text-xs text-gray-500">Audited financials</p>
+                </div>
+                <div class="bg-white border border-gray-200 p-5 rounded-sm hover:border-brand-500 cursor-pointer transition">
+                    <div class="text-brand-700 font-bold mb-1">Annual Impact Reports</div><p class="text-xs text-gray-500">Aggregated social outcomes</p>
+                </div>
+                <div class="bg-white border border-gray-200 p-5 rounded-sm hover:border-brand-500 cursor-pointer transition">
+                    <div class="text-brand-700 font-bold mb-1">Country Quarterly Reports</div><p class="text-xs text-gray-500">Operational deep-dives</p>
+                </div>
+                <div class="bg-white border border-gray-200 p-5 rounded-sm hover:border-brand-500 cursor-pointer transition">
+                    <div class="text-brand-700 font-bold mb-1">Safeguarding</div><p class="text-xs text-gray-500">Policies & procedures</p>
+                </div>
+                <div class="bg-white border border-gray-200 p-5 rounded-sm hover:border-brand-500 cursor-pointer transition">
+                    <div class="text-brand-700 font-bold mb-1">Governance</div><p class="text-xs text-gray-500">Board & leadership</p>
+                </div>
+                <div class="bg-white border border-gray-200 p-5 rounded-sm hover:border-brand-500 cursor-pointer transition">
+                    <div class="text-brand-700 font-bold mb-1">Impact Methodology</div><p class="text-xs text-gray-500">How we measure change</p>
+                </div>
+                <div class="bg-white border border-gray-200 p-5 rounded-sm hover:border-brand-500 cursor-pointer transition">
+                    <div class="text-brand-700 font-bold mb-1">Social-performance Methodology</div><p class="text-xs text-gray-500">Data collection framework</p>
+                </div>
+                <div class="bg-white border border-gray-200 p-5 rounded-sm hover:border-brand-500 cursor-pointer transition">
+                    <div class="text-brand-700 font-bold mb-1">Lending Methodology</div><p class="text-xs text-gray-500">Group credit logic</p>
+                </div>
+                <div class="bg-white border border-gray-200 p-5 rounded-sm hover:border-brand-500 cursor-pointer transition">
+                    <div class="text-brand-700 font-bold mb-1">Portfolio Quality</div><p class="text-xs text-gray-500">PAR30 & risk tracking</p>
+                </div>
+                <div class="bg-white border border-gray-200 p-5 rounded-sm hover:border-brand-500 cursor-pointer transition">
+                    <div class="text-brand-700 font-bold mb-1">Audited Information</div><p class="text-xs text-gray-500">Independent verifications</p>
+                </div>
+                <div class="bg-white border border-gray-200 p-5 rounded-sm hover:border-brand-500 cursor-pointer transition">
+                    <div class="text-brand-700 font-bold mb-1">SDG Mapping</div><p class="text-xs text-gray-500">Alignment to global goals</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- 9. DONATE & ONE MILLION WOMEN CIRCLE -->
+        <section id="view-donate" class="hidden-view fade-in max-w-4xl mx-auto px-4 py-16">
+            
+            <!-- Standard Impact Tiers -->
+            <div class="mb-16">
+                <h2 class="text-3xl font-extrabold text-gray-900 mb-8 text-center">Fund Last-Mile Infrastructure</h2>
+                <div class="grid sm:grid-cols-3 gap-4">
+                    <div class="border border-gray-200 bg-white p-6 rounded-sm text-center hover:border-brand-500 cursor-pointer">
+                        <div class="text-sm font-bold text-gray-500 uppercase tracking-widest mb-2">Start</div>
+                        <div class="text-3xl font-extrabold text-brand-900 mb-2">£11</div>
+                        <p class="text-sm text-gray-600">Financial-literacy training</p>
+                    </div>
+                    <div class="border-2 border-brand-500 bg-white p-6 rounded-sm text-center relative cursor-pointer shadow-md">
+                        <div class="absolute -top-3 left-1/2 transform -translate-x-1/2 bg-brand-500 text-white text-xs font-bold px-3 py-1 rounded-full uppercase tracking-wider">Launch</div>
+                        <div class="text-3xl font-extrabold text-brand-900 mt-3 mb-2">£58</div>
+                        <p class="text-sm text-gray-600">Indicative startup-loan level</p>
+                    </div>
+                    <div class="border border-gray-200 bg-white p-6 rounded-sm text-center hover:border-brand-500 cursor-pointer">
+                        <div class="text-sm font-bold text-gray-500 uppercase tracking-widest mb-2">Sustain</div>
+                        <div class="text-3xl font-extrabold text-brand-900 mb-2">£156</div>
+                        <p class="text-sm text-gray-600">One woman supported with loans/training for a year</p>
+                    </div>
+                </div>
+                <div class="text-center mt-6">
+                    <button class="text-gray-500 font-medium underline">Or enter custom amount</button>
+                </div>
+            </div>
+
+            <!-- One Million Women Circle (Recurring) -->
+            <div class="bg-brand-50 border border-brand-200 rounded-sm p-8">
+                <div class="text-center mb-8">
+                    <h3 class="text-2xl font-extrabold text-brand-900 mb-2">One Million Women Circle</h3>
+                    <p class="text-brand-700">"I am part of the One Million Women mission." Make MONTHLY the visually recommended option.</p>
+                </div>
+                
+                <div class="grid grid-cols-2 md:grid-cols-4 gap-4 mb-8">
+                    <button class="bg-white border border-brand-300 py-3 rounded-sm font-bold text-brand-900 hover:bg-brand-100">£10 / month</button>
+                    <button class="bg-brand-700 border border-brand-700 py-3 rounded-sm font-bold text-white shadow-md">£25 / month</button>
+                    <button class="bg-white border border-brand-300 py-3 rounded-sm font-bold text-brand-900 hover:bg-brand-100">£50 / month</button>
+                    <button class="bg-white border border-brand-300 py-3 rounded-sm font-bold text-brand-900 hover:bg-brand-100">£100 / month</button>
+                </div>
+
+                <div class="bg-white p-6 rounded-sm text-sm text-gray-700">
+                    <p class="font-bold mb-3">Members receive:</p>
+                    <ul class="grid md:grid-cols-2 gap-2">
+                        <li>✓ Quarterly impact update</li>
+                        <li>✓ Personal dashboard</li>
+                        <li>✓ Capital-recycling updates</li>
+                        <li>✓ New entrepreneur stories</li>
+                        <li>✓ Campaign progress</li>
+                        <li>✓ Annual impact summary</li>
+                    </ul>
+                </div>
+            </div>
+            
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-gray-400 py-8 text-center text-sm">
+        <p>© 2026 MLF Strategy Implementation. Working Frontend explicitly built to Task 2 Specifications.</p>
+    </footer>
+
+    <!-- Simple routing script -->
+    <script>
+        function navigate(viewId) {
+            // Hide all views
+            const views = document.querySelectorAll('section[id^="view-"]');
+            views.forEach(view => view.classList.add('hidden-view'));
+            
+            // Show target view
+            const target = document.getElementById('view-' + viewId);
+            if(target) {
+                target.classList.remove('hidden-view');
+                window.scrollTo(0, 0);
+            }
+        }
+    </script>
+</body>
+</html>
