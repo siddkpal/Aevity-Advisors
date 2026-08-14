@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Donate — MLF</title>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@500;600;700&family=Sora:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="nav-wrap">
+    <a href="index.html" class="logo"><span class="leaf">🌿</span><span>MLF<span class="logo-sub">Microloan Foundation</span></span></a>
+    <nav class="main-nav" id="mainNav">
+      <a href="who-we-are.html">Who We Are</a>
+      <a href="what-we-do.html">What We Do</a>
+      <a href="impact.html">Impact</a>
+      <a href="get-involved.html">Get Involved</a>
+      <a href="stories.html">Stories</a>
+      <a href="partners.html">For Partners</a>
+    </nav>
+    <div class="nav-actions">
+      <a href="dashboard.html" class="icon-link" title="Your donor dashboard" aria-label="Donor dashboard">👤</a>
+      <a href="donate.html" class="btn btn-primary">Donate</a>
+    </div>
+    <button class="nav-toggle" aria-label="Toggle menu" aria-expanded="false">☰</button>
+  </div>
+</header>
+
+<main id="main">
+  <section class="section">
+    <div class="container">
+      <div class="donate-shell">
+        <div>
+          <div class="eyebrow">Get Involved</div>
+          <h1>Make a Difference Today</h1>
+          <p>Choose how you want to contribute.</p>
+
+          <form id="donateForm">
+            <div class="give-toggle" role="tablist" aria-label="Giving frequency">
+              <button type="button" data-freq="onetime">One Time</button>
+              <button type="button" data-freq="monthly" class="active">Monthly</button>
+            </div>
+
+            <div class="amount-grid">
+              <button type="button" class="amount-btn" data-amount="11"><b>£11</b><span>Start — financial-literacy training</span></button>
+              <button type="button" class="amount-btn active" data-amount="58"><b>£58</b><span>Launch — a startup-loan level</span></button>
+              <button type="button" class="amount-btn" data-amount="156"><b>£156</b><span>Sustain — a woman for a year</span></button>
+            </div>
+
+            <div class="custom-amount">
+              <span>£</span>
+              <input type="number" id="customAmount" placeholder="Enter your own amount" min="1" aria-label="Custom donation amount in pounds">
+            </div>
+
+            <div class="impact-note" id="impactNote"></div>
+
+            <label for="donorName" style="font-size:.85rem; font-weight:600; color:var(--purple-900); display:block; margin-bottom:6px;">Your name</label>
+            <div class="custom-amount" style="margin-bottom:16px;">
+              <input type="text" id="donorName" placeholder="e.g. Beatrice Osei" aria-label="Your name">
+            </div>
+
+            <button type="submit" class="btn btn-primary btn-lg btn-block">Donate Now →</button>
+          </form>
+
+          <div class="secure-row">🔒 Secure Donation</div>
+          <div id="donateConfirm" class="callout" style="display:none; margin-top:20px;"></div>
+        </div>
+
+        <div class="quote-card">
+          <img src="assets/illus-portrait.svg" alt="Illustration portrait of Beatrice, an MLF client in Malawi">
+          <q>"Because of MLF, I can provide for my family and plan for the future."</q>
+          <p style="color:var(--purple-100); margin:0;">— Beatrice, Malawi</p>
+          <hr style="border-color:rgba(255,255,255,.18); margin:20px 0;">
+          <p style="color:var(--purple-100); font-size:.85rem; margin:0;">Your gift is trained, lent and repaid at a 95.5% rate — then relent to the next woman on the list.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" style="background:var(--bg-soft);" id="fundraise">
+    <div class="container">
+      <div class="section-head">
+        <div class="eyebrow">Other ways to give</div>
+        <h2>Fundraise, or give as an organisation</h2>
+      </div>
+      <div class="grid grid-3">
+        <div class="card"><h3>🎉 Start a fundraiser</h3><p>Ask friends, family or colleagues to back your birthday, run or bake sale for MLF.</p><a href="get-involved.html" class="btn btn-outline btn-block">See fundraising ideas</a></div>
+        <div class="card"><h3>🏢 Give as a business</h3><p>Corporate giving, matched donations and employee campaigns.</p><a href="partners.html" class="btn btn-outline btn-block">Explore corporate giving</a></div>
+        <div class="card"><h3>📈 Track what you give</h3><p>Every donor gets a personal Impact Account.</p><a href="dashboard.html" class="btn btn-outline btn-block">Preview the dashboard</a></div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="footer-stats">
+    <div class="fstat">🔎 <div><b>Transparent</b><span>See where every penny goes</span></div></div>
+    <div class="fstat">📏 <div><b>Measurable</b><span>Real impact. Real time.</span></div></div>
+    <div class="fstat">🤝 <div><b>Trustworthy</b><span>95.5% repayment. 2.54M+ women empowered.</span></div></div>
+    <div class="fstat">🌱 <div><b>Transformative</b><span>One donation. Many futures.</span></div></div>
+  </div>
+  <div class="footer-tagline">🌿 1 Million Women. Countless Futures.</div>
+  <div class="footer-links">
+    <div class="container">
+      <div class="footer-bottom">© <span class="cur-year">2026</span> MicroLoan Foundation — Case-competition prototype.</div>
+    </div>
+  </div>
+</footer>
+<script src="js/main.js"></script>
+</body>
+</html>

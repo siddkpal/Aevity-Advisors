@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Our Impact — MLF</title>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@500;600;700&family=Sora:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="nav-wrap">
+    <a href="index.html" class="logo"><span class="leaf">🌿</span><span>MLF<span class="logo-sub">Microloan Foundation</span></span></a>
+    <nav class="main-nav" id="mainNav">
+      <a href="who-we-are.html">Who We Are</a>
+      <a href="what-we-do.html">What We Do</a>
+      <a href="impact.html" class="active">Impact</a>
+      <a href="get-involved.html">Get Involved</a>
+      <a href="stories.html">Stories</a>
+      <a href="partners.html">For Partners</a>
+    </nav>
+    <div class="nav-actions">
+      <a href="dashboard.html" class="icon-link" title="Your donor dashboard" aria-label="Donor dashboard">👤</a>
+      <a href="donate.html" class="btn btn-primary">Donate</a>
+    </div>
+    <button class="nav-toggle" aria-label="Toggle menu" aria-expanded="false">☰</button>
+  </div>
+</header>
+
+<main id="main">
+  <section class="section-tight" style="background:var(--purple-900);">
+    <div class="container">
+      <div class="eyebrow" style="color:var(--purple-100);">Impact</div>
+      <h1 style="color:#fff;">Our Impact</h1>
+      <p style="color:var(--purple-100); max-width:560px;">Real numbers. Real stories. Real change.</p>
+    </div>
+  </section>
+
+  <section class="section-tight">
+    <div class="container">
+      <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:14px; margin-bottom:22px;">
+        <h2 class="mt-0" style="margin:0;">Our Impact at a Glance</h2>
+        <div class="give-toggle" id="impactToggle">
+          <button data-view="overall" class="active">Overall Impact</button>
+          <button data-view="year">This Year</button>
+        </div>
+      </div>
+
+      <div class="grid grid-5" id="impactKpis">
+        <div class="kpi-card"><div class="kpi-icon">👩🏾</div><b class="kpi-val" data-overall="2.54M+" data-year="160K+">2.54M+</b><span>Women Empowered</span></div>
+        <div class="kpi-card"><div class="kpi-icon">💷</div><b class="kpi-val" data-overall="$871M+" data-year="$96M+">$871M+</b><span>Loans Disbursed</span></div>
+        <div class="kpi-card"><div class="kpi-icon">✅</div><b class="kpi-val" data-overall="95.5%" data-year="95.9%">95.5%</b><span>Repayment Rate</span></div>
+        <div class="kpi-card"><div class="kpi-icon">🌍</div><b class="kpi-val" data-overall="4" data-year="4">4</b><span>Countries</span></div>
+        <div class="kpi-card"><div class="kpi-icon">📈</div><b class="kpi-val" data-overall="160K+" data-year="42K+">160K+</b><span>Women Reached in 2024</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="hero-grid" style="align-items:center;">
+        <div>
+          <div class="eyebrow">Lives Transformed</div>
+          <h2>Beyond the loan: income, education, food and health</h2>
+          <p>We track outcomes most lenders never measure — poverty status, food security, education and household wellbeing — so we can show the whole chain from a loan to a changed life, not just a repayment schedule.</p>
+          <a href="stories.html" class="btn btn-outline">Read their stories →</a>
+        </div>
+        <div class="hero-media" style="aspect-ratio:4/2.8;">
+          <img src="assets/illus-story-education.svg" alt="Illustration of a family whose children are able to stay in school">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- COUNTRY PROFILES -->
+  <section class="section" style="background:var(--bg-soft);">
+    <div class="container">
+      <div class="section-head">
+        <div class="eyebrow">Choose your impact — by country</div>
+        <h2>Four markets, one model</h2>
+        <p>Pick a country to see current clients, branches, portfolio quality and stories from that operation.</p>
+      </div>
+
+      <div class="grid grid-2">
+        <article class="card" id="malawi">
+          <span class="pill">Founding market</span>
+          <h3>🇲🇼 Malawi</h3>
+          <p>Our deepest rural branch network and longest track record.</p>
+          <div class="grid grid-2" style="margin-bottom:14px;">
+            <div class="kpi-card"><b>860K+</b><span>Clients reached (cumulative)</span></div>
+            <div class="kpi-card"><b>96.1%</b><span>Repayment rate</span></div>
+          </div>
+          <a href="stories.html" class="btn btn-outline">See Malawi stories →</a>
+        </article>
+
+        <article class="card" id="zambia">
+          <span class="pill teal">Fast-growing</span>
+          <h3>🇿🇲 Zambia</h3>
+          <p>Fast-growing client base across the Copperbelt and beyond.</p>
+          <div class="grid grid-2" style="margin-bottom:14px;">
+            <div class="kpi-card"><b>640K+</b><span>Clients reached (cumulative)</span></div>
+            <div class="kpi-card"><b>94.8%</b><span>Repayment rate</span></div>
+          </div>
+          <a href="stories.html" class="btn btn-outline">See Zambia stories →</a>
+        </article>
+
+        <article class="card" id="zimbabwe">
+          <span class="pill coral">Resilience</span>
+          <h3>🇿🇼 Zimbabwe</h3>
+          <p>Resilient lending that keeps businesses afloat through a volatile economy.</p>
+          <div class="grid grid-2" style="margin-bottom:14px;">
+            <div class="kpi-card"><b>560K+</b><span>Clients reached (cumulative)</span></div>
+            <div class="kpi-card"><b>93.6%</b><span>Repayment rate</span></div>
+          </div>
+          <a href="stories.html" class="btn btn-outline">See Zimbabwe stories →</a>
+        </article>
+
+        <article class="card" id="south-africa">
+          <span class="pill gold">Newest</span>
+          <h3>🇿🇦 South Africa</h3>
+          <p>Our newest and fastest-scaling operation.</p>
+          <div class="grid grid-2" style="margin-bottom:14px;">
+            <div class="kpi-card"><b>90K+</b><span>Clients reached (cumulative)</span></div>
+            <div class="kpi-card"><b>92.9%</b><span>Repayment rate</span></div>
+          </div>
+          <a href="stories.html" class="btn btn-outline">See South Africa stories →</a>
+        </article>
+      </div>
+
+      <div class="divider" id="challenge"></div>
+
+      <div class="section-head">
+        <div class="eyebrow">Choose your impact — by challenge</div>
+        <h2>Or follow a theme across all four countries</h2>
+      </div>
+      <div class="grid grid-4">
+        <div class="card"><h3>Women's Enterprise</h3><p>First loans and training for first-time entrepreneurs.</p></div>
+        <div class="card"><h3>Rural Finance</h3><p>Reaching villages conventional banks don't serve.</p></div>
+        <div class="card"><h3>Agriculture &amp; Food Security</h3><p>Financing that follows the growing season.</p></div>
+        <div class="card"><h3>Digital Inclusion</h3><p>First-time digital repayments in rural branches.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- IMPACT EXPLORER -->
+  <section class="section">
+    <div class="container">
+      <div class="section-head">
+        <div class="eyebrow">Impact Explorer</div>
+        <h2>The dashboard, made public</h2>
+        <p>The same operating and social-performance data we report to funders — open for anyone to explore.</p>
+      </div>
+      <div class="grid grid-4">
+        <div class="kpi-card"><b>2.54M+</b><span>Women reached</span></div>
+        <div class="kpi-card"><b>410K+</b><span>Businesses created</span></div>
+        <div class="kpi-card"><b>68%</b><span>Clients moved out of poverty</span></div>
+        <div class="kpi-card"><b>74%</b><span>Improved food security</span></div>
+        <div class="kpi-card"><b>310K+</b><span>Children supported into education</span></div>
+        <div class="kpi-card"><b>$41M+</b><span>Client savings mobilised</span></div>
+        <div class="kpi-card"><b>3.1%</b><span>Portfolio at risk (PAR30)</span></div>
+        <div class="kpi-card"><b>95.5%</b><span>Repayment rate</span></div>
+        <div class="kpi-card"><b>108%</b><span>Operational self-sufficiency</span></div>
+        <div class="kpi-card"><b>187</b><span>Clients per Loan &amp; Training Officer</span></div>
+        <div class="kpi-card"><b>61%</b><span>Repayments made digitally</span></div>
+        <div class="kpi-card"><b>2.4×</b><span>Times capital is recycled, on average</span></div>
+      </div>
+      <p class="small-muted text-center" style="margin-top:18px;">Figures are illustrative, modelled on the case brief's public data, for demonstration purposes.</p>
+    </div>
+  </section>
+
+  <section class="section" style="background:var(--bg-soft);">
+    <div class="container">
+      <div class="callout">
+        <div><strong>Want the audited numbers behind this page?</strong><p style="margin:6px 0 0;">Our Evidence Room has annual accounts, methodology and governance documents.</p></div>
+        <a href="partners.html#evidence" class="btn btn-primary">Open the Evidence Room</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="footer-stats">
+    <div class="fstat">🔎 <div><b>Transparent</b><span>See where every penny goes</span></div></div>
+    <div class="fstat">📏 <div><b>Measurable</b><span>Real impact. Real time.</span></div></div>
+    <div class="fstat">🤝 <div><b>Trustworthy</b><span>95.5% repayment. 2.54M+ women empowered.</span></div></div>
+    <div class="fstat">🌱 <div><b>Transformative</b><span>One donation. Many futures.</span></div></div>
+  </div>
+  <div class="footer-tagline">🌿 1 Million Women. Countless Futures.</div>
+  <div class="footer-links">
+    <div class="container">
+      <div class="footer-bottom">© <span class="cur-year">2026</span> MicroLoan Foundation — Case-competition prototype.</div>
+    </div>
+  </div>
+</footer>
+<script src="js/main.js"></script>
+<script>
+  document.getElementById('impactToggle').addEventListener('click', function(e){
+    var btn = e.target.closest('button'); if(!btn) return;
+    this.querySelectorAll('button').forEach(function(b){ b.classList.remove('active'); });
+    btn.classList.add('active');
+    var view = btn.getAttribute('data-view');
+    document.querySelectorAll('.kpi-val').forEach(function(el){
+      el.textContent = view === 'year' ? el.getAttribute('data-year') : el.getAttribute('data-overall');
+    });
+  });
+</script>
+</body>
+</html>

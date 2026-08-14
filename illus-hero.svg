@@ -1,0 +1,54 @@
+<svg viewBox="0 0 600 500" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Illustration of a rural woman entrepreneur at her market stall">
+  <defs>
+    <linearGradient id="skyG" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#F3E6D8"/>
+      <stop offset="100%" stop-color="#EAD3B8"/>
+    </linearGradient>
+    <linearGradient id="wrapG" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#D9A441"/>
+      <stop offset="100%" stop-color="#B87A2E"/>
+    </linearGradient>
+    <linearGradient id="dressG" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#5B21B6"/>
+      <stop offset="100%" stop-color="#3B0764"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="500" fill="url(#skyG)"/>
+  <ellipse cx="300" cy="470" rx="320" ry="40" fill="#C99A5B" opacity="0.35"/>
+  <!-- distant hills -->
+  <path d="M0 330 Q150 280 300 320 T600 300 V500 H0 Z" fill="#C9895A" opacity="0.25"/>
+  <path d="M0 370 Q200 330 400 365 T600 350 V500 H0 Z" fill="#B87A45" opacity="0.28"/>
+  <!-- stall -->
+  <rect x="70" y="230" width="180" height="10" fill="#8A5A2B"/>
+  <rect x="80" y="240" width="10" height="150" fill="#8A5A2B"/>
+  <rect x="230" y="240" width="10" height="150" fill="#8A5A2B"/>
+  <path d="M65 232 L155 190 L245 232 Z" fill="url(#wrapG)"/>
+  <g opacity="0.9">
+    <rect x="95" y="260" width="34" height="24" rx="3" fill="#E8734A"/>
+    <rect x="135" y="260" width="34" height="24" rx="3" fill="#1E9E8C"/>
+    <rect x="175" y="260" width="34" height="24" rx="3" fill="#D9A441"/>
+    <circle cx="112" cy="300" r="11" fill="#B4472A"/>
+    <circle cx="130" cy="300" r="11" fill="#B4472A"/>
+    <circle cx="148" cy="300" r="11" fill="#E8734A"/>
+    <circle cx="166" cy="300" r="11" fill="#D9A441"/>
+    <circle cx="184" cy="300" r="11" fill="#1E9E8C"/>
+  </g>
+  <!-- woman figure -->
+  <g transform="translate(330,120)">
+    <ellipse cx="90" cy="330" rx="80" ry="16" fill="#00000010"/>
+    <!-- dress -->
+    <path d="M40 160 C10 220 0 300 20 350 L160 350 C180 300 170 220 140 160 Z" fill="url(#dressG)"/>
+    <path d="M40 160 C10 220 0 300 20 350 L160 350 C180 300 170 220 140 160 Z" fill="none" stroke="#F1E9FE" stroke-width="2" stroke-dasharray="2 10" opacity="0.5"/>
+    <!-- arms -->
+    <path d="M40 175 C10 190 -5 230 5 260" stroke="#7A4A2A" stroke-width="16" stroke-linecap="round" fill="none"/>
+    <path d="M140 175 C170 190 185 230 175 260" stroke="#7A4A2A" stroke-width="16" stroke-linecap="round" fill="none"/>
+    <!-- neck + head -->
+    <rect x="78" y="120" width="24" height="30" fill="#7A4A2A"/>
+    <circle cx="90" cy="95" r="42" fill="#8A5A34"/>
+    <!-- head wrap -->
+    <path d="M46 90 C46 55 130 50 134 90 C134 70 118 58 90 58 C62 58 46 70 46 90Z" fill="url(#wrapG)"/>
+    <path d="M46 92 C60 108 120 108 134 92 L134 78 C120 92 60 92 46 78 Z" fill="#8A5A2B"/>
+    <circle cx="150" cy="80" r="10" fill="#D9A441"/>
+    <circle cx="34" cy="86" r="8" fill="#E8734A"/>
+  </g>
+</svg>

@@ -1,0 +1,17 @@
+<svg viewBox="0 0 400 320" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Illustration portrait of a rural woman entrepreneur">
+  <defs>
+    <linearGradient id="pbg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#5B21B6"/>
+      <stop offset="100%" stop-color="#2E0854"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="320" fill="url(#pbg)"/>
+  <circle cx="200" cy="150" r="150" fill="#ffffff08"/>
+  <circle cx="200" cy="145" r="58" fill="#B0784A"/>
+  <path d="M132 140 C132 95 268 95 268 140 C268 112 244 98 200 98 C156 98 132 112 132 140Z" fill="#D9A441"/>
+  <path d="M132 145 C155 168 245 168 268 145 L268 122 C245 148 155 148 132 122Z" fill="#B87A2E"/>
+  <rect x="170" y="195" width="60" height="40" fill="#8A5A34"/>
+  <path d="M120 300 C120 230 280 230 280 300Z" fill="#1E9E8C"/>
+  <circle cx="150" cy="270" r="9" fill="#D9A441"/>
+  <circle cx="250" cy="270" r="9" fill="#D9A441"/>
+</svg>
